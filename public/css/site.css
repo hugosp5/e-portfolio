@@ -1,0 +1,83 @@
+@import url("https://fonts.googleapis.com/css2?family=Fredoka:wght@600&display=swap");
+
+body {
+    margin: 0;
+    background-color: #071526;
+    color: #f1f5f9;
+    line-height: 1.6;
+}
+
+.entete {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: #000;
+}
+
+.menu,
+main,
+footer {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.menu ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+}
+
+.menu a:hover,
+.menu a:focus-visible {
+    text-decoration: underline;
+}
+
+.titre-page,
+main h1,
+main h2 {
+    font-family: "Fredoka", system-ui, sans-serif;
+    font-weight: 600;
+    color: #f1f5f9;
+}
+
+.titre-page {
+    margin: 0;
+}
+
+main {
+    padding: 2rem 1rem;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 600px) {
+    .menu,
+    .menu ul {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .menu ul {
+        gap: 0.5rem;
+    }
+}
