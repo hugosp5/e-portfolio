@@ -1,15 +1,79 @@
 {% extends 'base.html.twig' %}
 
+{% block title %}Portfolio{% endblock %}
+
 {% block body %}
-    <h1>Mon portfolio de compétences</h1>
 
-    <section>
-        <h2>Labo réseau personnel</h2>
-        <p>J’ai configuré trois machines virtuelles sur un même réseau et vérifié qu’elles pouvaient communiquer avec des tests de ping.</p>
-    </section>
+<h1>Mon portfolio</h1>
+<p>Mes compétences acquises en BUT Réseaux et Télécommunications.</p>
 
-    <section>
-        <h2>TP VLAN</h2>
-        <p>J’ai utilisé Cisco Packet Tracer pour configurer des VLAN et répartir les ports d’un commutateur entre plusieurs réseaux.</p>
-    </section>
+<section class="competence">
+    <h2>RT1 - Administrer les réseaux et Internet</h2>
+    <ul>
+        <li><a href="#ac1102">AC11.02 - Architecture des systèmes numériques</a></li>
+        <li><a href="#ac1105">AC11.05 - Diagnostic réseau</a></li>
+        <li><a href="#ac1101">AC11.01 - Fondamentaux de l'électricité</a></li>
+    </ul>
+</section>
+
+<section class="competence">
+    <h2>RT2 - Connecter les entreprises et les usagers</h2>
+    <ul>
+        <li><a href="#ac1205">AC12.05 - Communication technique</a></li>
+        <li><a href="#ac1201">AC12.01 - Analyse des signaux</a></li>
+    </ul>
+</section>
+
+<section class="competence">
+    <h2>RT3 - Créer des outils et applications informatiques</h2>
+    <ul>
+        <li><a href="#ac1301">AC13.01 - Systèmes informatiques</a></li>
+        <li><a href="#ac1306">AC13.06 - Travail collaboratif</a></li>
+    </ul>
+</section>
+
+<h1>Mes réalisations</h1>
+
+<section class="preuve" id="ac1102">
+    <h2>AC11.02</h2>
+    <p>Configuration d'un réseau avec Packet Tracer.</p>
+    <img src="{{ asset('images/ac1102.jpeg') }}" alt="Preuve" style="width:700px; max-width:100%; height:auto; display:block; margin:auto;">
+</section>
+
+<section class="preuve" id="ac1105">
+    <h2>AC11.05</h2>
+    <p>Analyse des communications avec Wireshark.</p>
+    <img src="{{ asset('images/ac1105.jpeg') }}" alt="Preuve" style="width:700px; max-width:100%; height:auto; display:block; margin:auto;">
+</section>
+
+<section class="preuve" id="ac1101">
+    <h2>AC11.01</h2>
+    <p>Réalisation de circuits électriques.</p>
+    <img src="{{ asset('images/ac1101.jpeg') }}" alt="Preuve" style="width:700px; max-width:100%; height:auto; display:block; margin:auto;">
+</section>
+
+<section class="preuve" id="ac1205">
+    <h2>AC12.05</h2>
+    <p>Présentation orale d'un travail technique.</p>
+    <img src="{{ asset('images/ac1205.jpeg') }}" alt="Preuve" style="width:700px; max-width:100%; height:auto; display:block; margin:auto;">
+</section>
+
+<section class="preuve" id="ac1201">
+    <h2>AC12.01</h2>
+    <p>Mesure des signaux avec un oscilloscope.</p>
+    <img src="{{ asset('images/ac1201.jpeg') }}" alt="Preuve" style="width:700px; max-width:100%; height:auto; display:block; margin:auto;">
+</section>
+
+<section class="preuve" id="ac1301">
+    <h2>AC13.01</h2>
+    <p>Utilisation des commandes Linux.</p>
+    <img src="{{ asset('images/ac1301.jpeg') }}" alt="Preuve" style="width:700px; max-width:100%; height:auto; display:block; margin:auto;">
+</section>
+
+<section class="preuve" id="ac1306">
+    <h2>AC13.06</h2>
+    <p>Utilisation de Git et GitHub.</p>
+    <img src="{{ asset('images/ac1306.jpeg') }}" alt="Preuve" style="width:700px; max-width:100%; height:auto; display:block; margin:auto;">
+</section>
+
 {% endblock %}

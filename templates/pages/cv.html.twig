@@ -1,19 +1,65 @@
 {% extends 'base.html.twig' %}
 
+{% block title %}Mon CV{% endblock %}
+
 {% block body %}
-    <h1>Mon CV</h1>
-    <p>Alternance en administration systèmes et réseaux · Lyon et alentours · Septembre 2027</p>
+
+<div class="container mt-5">
+
+    <header class="text-center">
+        <h1>Mon CV</h1>
+        <h2>Objectif : ingénieur réseaux et cybersécurité</h2>
+    </header>
+
+    <h2>Profil</h2>
+    <p>Étudiant en première année de BUT Réseaux et
+    Télécommunications à Roanne, je recherche une
+    alternance pour septembre 2027.</p>
 
     <h2>Formations</h2>
-    <p>BUT Réseaux et Télécommunications · IUT de Roanne · Première année</p>
+    <ul>
+        <li>BUT R&T - IUT de Roanne (2026-2029)</li>
+        <li>Baccalauréat STI2D SIN (2026)</li>
+    </ul>
 
-    <h2>Expériences professionnelles</h2>
-    <p>Campus Solidaire · Gestion du stock</p>
+    <h2>Expériences Professionnelles</h2>
+    <ul>
+        <li>Bénévole au Campus Solidaire</li>
+        <li>Gestion des stocks et inventaires</li>
+    </ul>
 
     <h2>Compétences</h2>
     <ul>
-        <li>Configuration de VLAN avec Cisco Packet Tracer</li>
-        <li>Configuration réseau de machines virtuelles sous Linux</li>
-        <li>Vérification de la connectivité avec ping</li>
+        <li>Bases des réseaux informatiques</li>
+        <li>Configuration de VLAN</li>
+        <li>Utilisation de Linux et Windows</li>
+        <li>Utilisation de Packet Tracer et Wireshark</li>
+        <li>Bases du HTML, CSS et Symfony</li>
     </ul>
+
+    <h2>Formations complémentaires</h2>
+    <ul>
+        <li>Microsoft Learn : cours SC-900 suivi</li>
+        <li>Cisco NetAcad : formation en cybersécurité</li>
+        <li>Cisco CCST : formation suivie</li>
+    </ul>
+    <p>Examens de certification non passés.</p>
+
+    <h2>Langues</h2>
+    <ul>
+        <li>Français : courant</li>
+        <li>Anglais : niveau B2</li>
+    </ul>
+
+    <hr>
+
+    <div class="text-center mt-4">
+        <a href="{{ asset('documents/cv.pdf') }}"
+           class="btn btn-primary" download>
+            Télécharger mon CV en PDF
+        </a>
+    </div>
+
+</div>
+
 {% endblock %}
