@@ -1,10 +1,85 @@
 {% extends 'base.html.twig' %}
 
+{% block title %}About me{% endblock %}
+
 {% block body %}
-    <h1>À propos de moi</h1>
 
-    <p>Je m’intéresse aux réseaux informatiques, aux systèmes Linux et à la cybersécurité.</p>
+<div class="container" lang="en">
 
-    <h2>Mon projet personnel</h2>
-    <p>Chez moi, j’ai monté un petit labo réseau pour m’entraîner à configurer des machines virtuelles.</p>
+    <h1>Learn more about me</h1>
+
+    <div class="row">
+
+        <section class="col-md-6">
+            <h2>My hobbies</h2>
+
+            <video autoplay muted loop playsinline>
+                <source src="{{ asset('videos/basket.mp4') }}" type="video/mp4">
+            </video>
+
+            <p>
+                I really enjoy basketball, playing video games
+                and going out with my friends.
+                Basketball is my biggest passion.
+            </p>
+        </section>
+
+        <section class="col-md-6">
+            <h2>My personal projects</h2>
+
+            <img src="{{ asset('images/homelab.png') }}" alt="My Home Lab">
+
+            <p>
+                I created my own Home Lab with several virtual machines
+                to practise networking and simulate cyberattacks
+                in an isolated environment.
+            </p>
+        </section>
+
+        <div class="col-12">
+            <section class="col-md-6 mx-auto">
+                <h2>My travels</h2>
+
+                <video autoplay muted loop playsinline>
+                    <source src="{{ asset('videos/voyage.mp4') }}" type="video/mp4">
+                </video>
+
+                <p>
+                    I love travelling and discovering new cultures.
+                    This year, I visited London, the United States
+                    and Canada.
+                </p>
+            </section>
+        </div>
+
+        <section class="col-md-6">
+            <h2>My additional training</h2>
+
+            <img src="{{ asset('images/formation.png') }}" alt="My additional training">
+
+            <p>
+                Outside of my studies, I take SC-900 and CCST courses.
+                I plan to take a certification exam
+                by the end of January 2027.
+            </p>
+        </section>
+
+        <section class="col-md-6">
+            <h2>My future goals</h2>
+
+            <video autoplay muted loop playsinline>
+                <source src="{{ asset('videos/serveur.mp4') }}" type="video/mp4">
+            </video>
+
+            <p>
+                My goal is to become a network and cybersecurity engineer.
+                I would also like to find a work-study placement
+                during my second year.
+            </p>
+        </section>
+
+    </div>
+
+</div>
+
 {% endblock %}

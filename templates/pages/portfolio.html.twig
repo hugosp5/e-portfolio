@@ -5,75 +5,128 @@
 {% block body %}
 
 <h1>Mon portfolio</h1>
-<p>Mes compétences acquises en BUT Réseaux et Télécommunications.</p>
 
-<section class="competence">
-    <h2>RT1 - Administrer les réseaux et Internet</h2>
+<section>
+    <h2>RT1 - Administrer</h2>
     <ul>
-        <li><a href="#ac1102">AC11.02 - Architecture des systèmes numériques</a></li>
-        <li><a href="#ac1105">AC11.05 - Diagnostic réseau</a></li>
-        <li><a href="#ac1101">AC11.01 - Fondamentaux de l'électricité</a></li>
+        <li><a href="#ac1102">AC11.02</a></li>
+    </ul>
+
+    <h2>RT2 - Connecter</h2>
+    <ul>
+        <li><a href="#ac1201">AC12.01</a></li>
+    </ul>
+
+    <h2>RT3 - Programmer</h2>
+    <ul>
+        <li><a href="#ac1301">AC13.01</a></li>
     </ul>
 </section>
 
-<section class="competence">
-    <h2>RT2 - Connecter les entreprises et les usagers</h2>
-    <ul>
-        <li><a href="#ac1205">AC12.05 - Communication technique</a></li>
-        <li><a href="#ac1201">AC12.01 - Analyse des signaux</a></li>
-    </ul>
+<hr>
+
+<section>
+    <h2>RT1 - Administrer</h2>
+
+    <h3 id="ac1102">AC11.02</h3>
+    <img src="{{ asset('images/ac11.02.png') }}" alt="Capture Wireshark">
+
+    <p><strong>Description :</strong>
+        Lors d'un TP de réseau, j'ai utilisé Wireshark
+        pour capturer et analyser des trames réseau.
+        J'ai identifié les protocoles utilisés et les
+        adresses IP des machines.
+    </p>
+
+    <p><strong>Auto-évaluation :</strong> 3/4</p>
+
+    <p><strong>Analyse réflexive :</strong>
+       <p><strong>Analyse réflexive :</strong>
+    Ce TP m'a permis de mieux comprendre le fonctionnement
+    des échanges entre plusieurs machines sur un réseau.
+    Grâce à Wireshark, j'ai pu observer concrètement les
+    protocoles étudiés en cours et comprendre leur rôle.
+    Au début, j'avais du mal à retrouver certaines
+    informations dans les trames. Avec la pratique,
+    j'arrive maintenant à identifier les adresses IP,
+    les protocoles et les ports utilisés.
+    Je dois cependant encore progresser dans l'utilisation
+    des filtres et dans l'analyse des trames plus complexes.
+    Je me suis donc attribué la note de 3/4.
+</p>
+    </p>
 </section>
 
-<section class="competence">
-    <h2>RT3 - Créer des outils et applications informatiques</h2>
-    <ul>
-        <li><a href="#ac1301">AC13.01 - Systèmes informatiques</a></li>
-        <li><a href="#ac1306">AC13.06 - Travail collaboratif</a></li>
-    </ul>
+<hr>
+
+<section>
+    <h2>RT2 - Connecter</h2>
+
+    <h3 id="ac1201">AC12.01</h3>
+    <img src="{{ asset('images/ac12.01.jpeg') }}" alt="Oscilloscope">
+
+    <p><strong>Description :</strong>
+        Lors d'un TP d'électronique, j'ai utilisé un
+        oscilloscope et un GBF pour générer, observer
+        et mesurer des signaux électriques.
+    </p>
+
+    <p><strong>Auto-évaluation :</strong> 2/4</p>
+
+    <p><strong>Analyse réflexive :</strong>
+        <p><strong>Analyse réflexive :</strong>
+    Ce TP m'a permis de découvrir le fonctionnement
+    de l'oscilloscope et du GBF. J'ai appris à observer
+    différents signaux électriques et à effectuer
+    des mesures. J'ai rencontré des difficultés dans
+    les réglages de l'oscilloscope, notamment pour
+    obtenir un affichage correct du signal.
+    Je comprends mieux le lien entre les notions
+    étudiées en cours et leur application en TP.
+    Cependant, je ne suis pas encore totalement autonome
+    dans l'utilisation de ces appareils.
+    Je dois davantage pratiquer pour améliorer
+    mes réglages et l'interprétation de mes résultats.
+    C'est pour cette raison que je me suis attribué 2/4.
+</p>
+    </p>
 </section>
 
-<h1>Mes réalisations</h1>
+<hr>
 
-<section class="preuve" id="ac1102">
-    <h2>AC11.02</h2>
-    <p>Configuration d'un réseau avec Packet Tracer.</p>
-    <img src="{{ asset('images/ac1102.jpeg') }}" alt="Preuve" style="width:700px; max-width:100%; height:auto; display:block; margin:auto;">
-</section>
+<section>
+    <h2>RT3 - Programmer</h2>
 
-<section class="preuve" id="ac1105">
-    <h2>AC11.05</h2>
-    <p>Analyse des communications avec Wireshark.</p>
-    <img src="{{ asset('images/ac1105.jpeg') }}" alt="Preuve" style="width:700px; max-width:100%; height:auto; display:block; margin:auto;">
-</section>
+    <h3 id="ac1301">AC13.01</h3>
+    <img src="{{ asset('images/ac13.01.png') }}" alt="Test de connectivité">
 
-<section class="preuve" id="ac1101">
-    <h2>AC11.01</h2>
-    <p>Réalisation de circuits électriques.</p>
-    <img src="{{ asset('images/ac1101.jpeg') }}" alt="Preuve" style="width:700px; max-width:100%; height:auto; display:block; margin:auto;">
-</section>
+    <p><strong>Description :</strong>
+        J'ai utilisé Cisco Packet Tracer pour tester
+        la communication entre des machines à l'aide
+        de la commande ping.
+    </p>
 
-<section class="preuve" id="ac1205">
-    <h2>AC12.05</h2>
-    <p>Présentation orale d'un travail technique.</p>
-    <img src="{{ asset('images/ac1205.jpeg') }}" alt="Preuve" style="width:700px; max-width:100%; height:auto; display:block; margin:auto;">
-</section>
+    <p><strong>Auto-évaluation :</strong> 3/4</p>
 
-<section class="preuve" id="ac1201">
-    <h2>AC12.01</h2>
-    <p>Mesure des signaux avec un oscilloscope.</p>
-    <img src="{{ asset('images/ac1201.jpeg') }}" alt="Preuve" style="width:700px; max-width:100%; height:auto; display:block; margin:auto;">
-</section>
-
-<section class="preuve" id="ac1301">
-    <h2>AC13.01</h2>
-    <p>Utilisation des commandes Linux.</p>
-    <img src="{{ asset('images/ac1301.jpeg') }}" alt="Preuve" style="width:700px; max-width:100%; height:auto; display:block; margin:auto;">
-</section>
-
-<section class="preuve" id="ac1306">
-    <h2>AC13.06</h2>
-    <p>Utilisation de Git et GitHub.</p>
-    <img src="{{ asset('images/ac1306.jpeg') }}" alt="Preuve" style="width:700px; max-width:100%; height:auto; display:block; margin:auto;">
+    <p><strong>Analyse réflexive :</strong>
+        <p><strong>Analyse réflexive :</strong>
+    Ce travail m'a permis de comprendre l'importance
+    des commandes de diagnostic dans un réseau informatique.
+    Grâce à la commande ping, j'ai pu vérifier
+    si deux machines pouvaient communiquer entre elles.
+    J'ai compris qu'une mauvaise configuration
+    des adresses IP pouvait empêcher cette communication.
+    Je suis maintenant capable de réaliser ce type
+    de test de manière autonome et d'interpréter
+    les résultats obtenus.
+    Cependant, la commande ping ne permet pas
+    d'identifier précisément tous les problèmes réseau.
+    Je dois donc apprendre à utiliser davantage
+    de commandes pour approfondir mes diagnostics.
+    Je considère avoir une bonne maîtrise des bases,
+    ce qui justifie mon auto-évaluation de 3/4.
+</p>
+    </p>
 </section>
 
 {% endblock %}

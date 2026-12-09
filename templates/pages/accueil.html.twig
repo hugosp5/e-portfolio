@@ -1,13 +1,44 @@
 {% extends 'base.html.twig' %}
 
+{% block title %}Home{% endblock %}
+
 {% block body %}
-    <h1>Hugo Feidenam-Remahore</h1>
-    <p>Étudiant en première année de BUT Réseaux et Télécommunications à Roanne, groupe B2.</p>
-<section class="container">
-    <h2>Pour en savoir plus</h2>
-    <a class="btn btn-info" href="{{ path('app_a_propos') }}">
-        Découvrir mes centres d’intérêt
-    </a>
+
+<section class="accueil" lang="en">
+
+    <h1>Hugo FEIDENAM-REMAHORE</h1>
+
+    <h2>Understanding networks today to better secure them tomorrow.</h2>
+
+    <p>First-year Networks and Telecommunications student</p>
+
+    <p>IUT of Roanne - Group B2</p>
+
+    <p>Academic year 2026-2027</p>
+
+    <hr>
+
+    <p>
+        I am currently a first-year student, developing my skills
+        in computer networks. My goal is to become a network
+        and cybersecurity engineer.
+    </p>
+
+    <div class="container">
+
+        <h2>Learn more about me</h2>
+
+        <p>
+            Discover my interests, personal projects
+            and future ambitions.
+        </p>
+
+        <a href="/a-propos" class="btn btn-primary">
+            Learn more
+        </a>
+
+    </div>
+
 </section>
-   
+
 {% endblock %}

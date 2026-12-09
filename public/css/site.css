@@ -1,25 +1,17 @@
-@import url('https://fonts.googleapis.com/css2?family=Fredoka&display=swap');
+html {
+    scroll-behavior: smooth;
+}
 
-/* Style général */
 body {
-    margin: 0;
-    background-color: #071526;
-    color: white;
-    font-family: Arial, sans-serif;
-}
-
-h1, h2, h3 {
     font-family: 'Fredoka', sans-serif;
+    background-color: #142b40;
+    color: white;
 }
 
-h1 {
-    text-align: center;
-}
-
-/* Navigation */
-.entete {
+.menu, footer {
     background-color: black;
     padding: 20px;
+    text-align: center;
 }
 
 .menu ul {
@@ -31,67 +23,75 @@ h1 {
     padding: 0;
 }
 
-a {
+.menu a {
     color: white;
     text-decoration: none;
 }
 
-a:hover {
-    color: #93c5fd;
+.menu a:hover {
+    color: #5dade2;
 }
 
-/* Contenu des pages */
 main {
-    max-width: 1000px;
-    margin: auto;
-    padding: 30px;
+    padding: 40px 0;
 }
 
-/* Portfolio */
-.competence, .preuve {
-    background-color: #10243b;
-    padding: 20px;
-    margin: 20px 0;
-    border-radius: 15px;
-}
-
-li {
-    margin: 10px 0;
-}
-
-/* Images */
-img {
-    max-width: 100%;
-}
-
-/* Pied de page */
-footer {
+h1, .accueil, .objectif, .telechargement {
     text-align: center;
-    padding: 20px;
-}
-html {
-    scroll-behavior: smooth;
 }
 
-.preuve {
-    background-color: #10243b;
-    padding: 25px;
-    margin: 30px 0;
-    border-radius: 15px;
-    scroll-margin-top: 100px;
+h2, h3 {
+    margin-top: 25px;
 }
 
-.competence a, .preuve a {
-    color: #93c5fd;
+section {
+    margin-bottom: 35px;
 }
 
-.preuve img {
-    max-width: 100%;
-}
-.preuve img {
-    width: 700px;
+/* Images du portfolio */
+
+section img {
+    width: 650px;
     max-width: 100%;
     height: auto;
     display: block;
     margin: 20px auto;
+}
+
+/* Page Learn more */
+
+.col-md-6 {
+    padding: 20px;
+    text-align: center;
+}
+
+.col-md-6 video,
+.col-md-6 img {
+    width: 450px;
+    max-width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 20px;
+    display: block;
+    margin: 20px auto;
+}
+
+.col-md-6 p {
+    line-height: 1.6;
+}
+
+.loisirs {
+    display: flex;
+    gap: 20px;
+}
+
+/* Version mobile */
+
+@media (max-width: 600px) {
+    .menu ul, .loisirs {
+        flex-direction: column;
+    }
+}
+.col-md-6 img {
+    object-fit: contain;
 }

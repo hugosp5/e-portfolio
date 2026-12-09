@@ -4,68 +4,61 @@
 
 {% block body %}
 
-<div class="container mt-5">
+<h1>Mon CV</h1>
+<p class="objectif">Objectif : ingénieur réseaux et cybersécurité</p>
 
-    <header class="text-center">
-        <h1>Mon CV</h1>
-        <h2>Objectif : ingénieur réseaux et cybersécurité</h2>
-    </header>
+<h2>Formations</h2>
+<ul>
+    <li>BUT Réseaux et Télécommunications - IUT de Roanne</li>
+    <li>Baccalauréat STI2D, spécialité SIN</li>
+</ul>
 
-    <h2>Profil</h2>
-    <p>
-        Étudiant en première année de BUT Réseaux et
-        Télécommunications à Roanne, je recherche une
-        alternance pour septembre 2027.
-    </p>
+<h2>Expériences Professionnelles</h2>
+<ul>
+    <li>Campus Solidaire - Bénévolat</li>
+    <li>Gestion des stocks et inventaires</li>
+</ul>
 
-    <h2>Formations</h2>
-    <ul>
-        <li>BUT R&T - IUT de Roanne (2026-2029)</li>
-        <li>Baccalauréat STI2D SIN (2026)</li>
-    </ul>
+<h2>Compétences</h2>
+<ul>
+    <li>Réseaux, IPv4, IPv6 et VLAN</li>
+    <li>Linux et Windows</li>
+    <li>Packet Tracer et Wireshark</li>
+    <li>HTML, CSS et Symfony</li>
+    <li>C et Python</li>
+</ul>
 
-    <h2>Expériences Professionnelles</h2>
-    <ul>
-        <li>Bénévole au Campus Solidaire</li>
-        <li>Gestion des stocks et inventaires</li>
-    </ul>
+<h2>Formations complémentaires</h2>
+<ul>
+    <li>Microsoft Learn - SC-900</li>
+    <li>Cisco Networking Academy - Préparation CCST</li>
+</ul>
 
-    <h2>Compétences</h2>
-    <ul>
-        <li>Bases des réseaux informatiques</li>
-        <li>Configuration de VLAN</li>
-        <li>Utilisation de Linux et Windows</li>
-        <li>Utilisation de Packet Tracer et Wireshark</li>
-        <li>Bases du HTML, CSS et Symfony</li>
-    </ul>
+<h2>Langues</h2>
+<ul>
+    <li>Français : courant</li>
+    <li>Anglais : B2</li>
+</ul>
 
-    <h2>Formations complémentaires</h2>
-    <ul>
-        <li>Microsoft Learn : cours SC-900 suivi</li>
-        <li>Cisco NetAcad : formation en cybersécurité</li>
-        <li>Cisco CCST : formation suivie</li>
-    </ul>
+<hr>
 
-    <p>Examens de certification non passés.</p>
+<section class="telechargement">
+    <h2>Télécharger mon CV</h2>
 
-    <h2>Langues</h2>
-    <ul>
-        <li>Français : courant</li>
-        <li>Anglais : niveau B2</li>
-    </ul>
+    <form action="{{ asset('documents/cv.pdf') }}">
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" class="form-control" required>
 
-    <hr>
+        <label for="prenom">Prénom</label>
+        <input type="text" id="prenom" class="form-control" required>
 
-    <div class="text-center mt-4 mb-5">
+        <label for="mail">E-mail</label>
+        <input type="email" id="mail" class="form-control" required>
 
-        <a href="{{ asset('documents/cv.pdf') }}"
-           class="btn btn-primary"
-           download="CV-Hugo.pdf">
-            Télécharger mon CV en PDF
-        </a>
-
-    </div>
-
-</div>
+        <button type="submit" class="btn btn-primary">
+            Accéder à mon CV
+        </button>
+    </form>
+</section>
 
 {% endblock %}
